@@ -1,0 +1,96 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #152922;
+  background: #f1f5f1;
+  font-synthesis: none;
+  line-height: 1.5;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body { margin: 0; }
+
+main {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: max(1.5rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right))
+    max(1rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+}
+
+h1, h2, p, dl { margin: 0; }
+h1 { font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.15; }
+h2 { font-size: 1.05rem; }
+p, dl { overflow-wrap: anywhere; }
+
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: space-between;
+  gap: 0.9rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.brand { color: #1f604c; font-size: 1.125rem; font-weight: 750; }
+.mode { margin-top: 0.45rem; color: #42574e; }
+.language { display: grid; gap: 0.15rem; }
+
+.overview {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  background: #143f33;
+  color: white;
+}
+
+.overview p { margin-top: 0.25rem; }
+.overview .detail { color: #cce1d7; font-size: 0.875rem; }
+
+.checks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr));
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.checks section {
+  display: grid;
+  align-content: start;
+  gap: 0.65rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid #cfddd4;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.checks dl div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 0.5rem;
+}
+
+dt { color: #42574e; }
+dd { margin: 0; font-weight: 650; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+button, select {
+  min-height: 3rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid #538071;
+  border-radius: 0.5rem;
+  background: #e8f2ec;
+  color: #143f33;
+  font: inherit;
+  font-weight: 650;
+}
+
+button, select { cursor: pointer; }
+button:disabled { cursor: default; opacity: 0.55; }
+:is(button, select):focus-visible { outline: 3px solid #146453; outline-offset: 2px; }
+
+.feedback { margin-top: 0.75rem; }
+.error { color: #8d2525; }
